@@ -1,6 +1,16 @@
 ![Xianze Gu · Computer Science at UC Santa Barbara](./coast.svg)
 
-I’m interested in backend systems and AI infrastructure. I like following a request from the browser to the database and testing what happens along the way.
+I’m a CS student at UC Santa Barbara interested in backend systems and AI infrastructure. Right now I’m building a multi-agent simulation engine for interactive fiction.
+
+### Featured project · Qixia Town
+
+**浮生万象 · 栖霞镇** · Playable prototype · `Python` `FastAPI` `SQLite`
+
+You have 30 days in a town of 12 residents. Someone owes money. Who knows about the debt, who will tell you, and who will help pay it off? The answers change as news travels and friendships shift.
+
+Each character plans with only the information they have. The engine checks proposed actions against the world’s rules and records the outcome. It can route key decisions to an AI model and replay them later without calling the model again.
+
+**Replay tests** · 70 recorded games across 7 versions reproduce the same events and final states.
 
 ### Selected contributions
 
