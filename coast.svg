@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">Xianze Gu · Computer Science at UC Santa Barbara</title>
+  <desc id="desc">A sunset over the Santa Barbara coast, with the campus bell tower and palms above the bluff.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#547da3"/><stop offset=".39" stop-color="#e49e91"/><stop offset=".7" stop-color="#ffce90"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#689eb1"/><stop offset="1" stop-color="#225375"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#0c233e"/><stop offset=".3" stop-color="#122e4c"/><stop offset=".69" stop-color="#173952" stop-opacity="0"/>
+    </linearGradient>
+    <g id="palm" fill="#102f48">
+      <path d="M-4 0Q2 -42 -2 -94L1 -94Q4 -56 3 0Z"/>
+      <path d="M0 -94Q-17 -107 -30 -89Q-21 -94 -14 -94L-17 -90Q-10 -95 -3 -93Q-24 -90 -18 -68L-12 -81L-12 -76Q-7 -87 0 -91Q-4 -79 4 -73Q2 -84 3 -91Q15 -85 18 -73Q21 -88 7 -94L18 -91L15 -95L31 -90Q22 -106 3 -97Q12 -108 22 -108Q9 -114 0 -100Q-1 -115 -15 -116L-7 -108L-11 -109Z"/>
+    </g>
+  </defs>
+  <rect width="1200" height="240" fill="url(#sky)"/>
+  <circle cx="852" cy="127" r="45" fill="#fff1bd"/>
+  <path fill="#ffddae" opacity=".64" d="M662 85l62 -6 18 2 42 4zM893 65l58 -6 27 4 49 2zM701 118l57 -6 16 3 49 3zM920 110l78 -7 72 7z"/>
+  <path fill="#a37483" d="M360 118L507 85L620 119L663 108L705 125L729 124L816 154H360ZM875 154L929 133L952 136L1009 113L1034 117L1130 83L1200 91V157Z"/>
+  <path fill="#656788" d="M360 94L582 117L671 143L707 140L775 157H360ZM895 158L1002 132L1027 138L1102 119L1142 122L1200 93V158Z"/>
+  <path fill="#375775" d="M395 92L550 127L581 125L700 158H395ZM933 158L1013 146L1111 142L1200 110V158Z"/>
+  <path fill="url(#sea)" d="M0 157H1200V240H0Z"/>
+  <path fill="#ffe4ac" d="M794 157h121l-42 3 10 2 -69 1 22 -3zM821 167h79l-58 3zM796 174h81l-26 4zM840 183h57l-44 3zM811 191h54l-20 3zM849 203h46l-34 2zM794 215h63l-42 2z"/>
+  <path fill="none" stroke="#a0c3c9" stroke-width="2" opacity=".73" d="M646 166h79m17 0h29m138 8h44m-259 12h81m-38 14h57m114 -11h102m-378 34h114m143 2h60"/>
+  <g fill="#1e415b">
+    <path d="M1047 145V65H1044V57H1074V65H1071V145H1090V132H1115V151Z"/>
+    <path fill="#ffc794" d="M1047 67h5v70h-5zM1056 68h3v16h-3zM1063 68h3v16h-3zM1044 58h30v2h-30z"/>
+    <path d="M978 156v-12h20v-5h22v-7h17v4h49v-8h22v11h32v22Z"/>
+  </g>
+  <use href="#palm" transform="translate(1006 153) scale(.42)"/>
+  <use href="#palm" transform="translate(1023 154) scale(.57)"/>
+  <use href="#palm" transform="translate(1115 160) rotate(5) scale(.86)"/>
+  <use href="#palm" transform="translate(1167 158) rotate(-5) scale(1.23)"/>
+  <path fill="#102f48" d="M1200 129L1153 138L1145 133L1132 136L1106 134L1087 143L1052 139L1014 146L1002 144L948 156L965 169L974 168L981 175L1043 185L1062 197L1100 204L1136 229L1200 240Z"/>
+  <path fill="#0a243c" d="M1200 159L1131 165L1109 179L1067 189L1051 209L1008 223L962 240H1200Z"/>
+  <path fill="none" stroke="#223b54" stroke-width="2.5" stroke-linecap="round" d="M767 45q8 -2 13 5q3 -8 12 -9m-48 22q6 -2 10 3q2 -6 9 -7m39 -32q5 -1 8 3q2 -5 8 -6"/>
+  <rect width="1200" height="240" fill="url(#shade)"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="59" y="118" fill="#fffaf0" font-size="76" font-weight="bold" letter-spacing="-2">Xianze Gu</text>
+    <text x="62" y="169" fill="#d1e5f2" font-size="30" font-weight="500">Computer Science  ·  UC Santa Barbara</text>
+  </g>
+</svg>
